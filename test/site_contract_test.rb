@@ -11,6 +11,7 @@ class SiteContractTest < Minitest::Test
   ROOT = Pathname(__dir__).join("..").expand_path
   SITE = ROOT.join("_site")
   EXPECTED_PROJECT_IDS = %w[
+    astrophoto-anatomy
     xrai-vision
     openinsider
     barcelona-housing
@@ -302,7 +303,7 @@ class SiteContractTest < Minitest::Test
     assert_equal publication_dates.sort.reverse, publication_dates
     entries.each { |entry| assert_match(%r{<p class="post-excerpt">[^<]+</p>}, entry) }
     assert_includes home, 'href="/articulos/"'
-    assert_equal %w[openinsider backio], home.scan(%r{href="/projects/#([^"]+)"}).flatten
+    assert_equal %w[astrophoto-anatomy openinsider backio], home.scan(%r{href="/projects/#([^"]+)"}).flatten
     assert_match(%r{<h1>Artículos</h1>}, archive)
     assert_includes archive, 'href="/observatorio-atalaya/"'
     spanish = SITE.join("projects/index.html").read

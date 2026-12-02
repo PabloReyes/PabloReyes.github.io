@@ -71,12 +71,17 @@
         "numberOfItems": {{ site.data.projects | size }},
         "itemListElement": [
           {% for project in site.data.projects %}
+            {% if page_lang == "en" %}
+              {% assign project_title = project.title_en | default: project.title %}
+            {% else %}
+              {% assign project_title = project.title %}
+            {% endif %}
             {
               "@type": "ListItem",
               "position": {{ forloop.index }},
               "item": {
                 "@type": "CreativeWork",
-                "name": {{ project.title | jsonify }}{% if project.url %},
+                "name": {{ project_title | jsonify }}{% if project.url %},
                 "url": {{ project.url | jsonify }}{% endif %}
               }
             }{% unless forloop.last %},{% endunless %}

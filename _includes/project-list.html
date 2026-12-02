@@ -1,14 +1,16 @@
 {% assign project_lang = include.lang | default: page.lang | default: site.lang %}
 {% for project in site.data.projects %}
   {% if project_lang == "en" %}
+    {% assign project_title = project.title_en | default: project.title %}
     {% assign project_summary = project.summary_en | default: project.summary %}
     {% assign project_purpose = project.purpose_en | default: project.purpose %}
-    {% assign project_image_label = "Open larger image of " | append: project.title %}
+    {% assign project_image_label = "Open larger image of " | append: project_title %}
     {% assign project_technologies_label = "Main technologies" %}
   {% else %}
+    {% assign project_title = project.title %}
     {% assign project_summary = project.summary %}
     {% assign project_purpose = project.purpose %}
-    {% assign project_image_label = "Ampliar imagen de " | append: project.title %}
+    {% assign project_image_label = "Ampliar imagen de " | append: project_title %}
     {% assign project_technologies_label = "Tecnologías principales" %}
   {% endif %}
 
@@ -23,7 +25,7 @@
           type="button"
           class="project-image-button"
           data-modal-src="{{ project_image | relative_url }}"
-          data-modal-alt="{{ project.title | escape }}"
+          data-modal-alt="{{ project_title | escape }}"
           aria-label="{{ project_image_label | escape }}">
           <picture class="project-card__media">
             <source
@@ -44,9 +46,9 @@
       <div class="post-content-text">
         <h2 class="post-title">
           {% if project.url %}
-            <a class="project-title-link" href="{{ project.url }}" target="_blank" rel="noopener noreferrer">{{ project.title }}</a>
+            <a class="project-title-link" href="{{ project.url }}" target="_blank" rel="noopener noreferrer">{{ project_title }}</a>
           {% else %}
-            <span>{{ project.title }}</span>
+            <span>{{ project_title }}</span>
           {% endif %}
         </h2>
 

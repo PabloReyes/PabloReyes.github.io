@@ -1,3 +1,24 @@
+- id: astrophoto-anatomy
+  featured_order: 1
+  featured_summary: Observatorio web interactivo en 9 etapas que explica cómo se construye una astrofotografía desde los fotones y la óptica hasta el apilado, la calibración y el procesado final.
+  title: Anatomía de una astrofotografía
+  title_en: Anatomy of an Astrophotograph
+  year: 2026
+  image: astrophoto_anatomy.png
+  image_width: 1440
+  image_height: 1000
+  summary: "Observatorio visual interactivo en 9 etapas basado en una fotografía propia de la Nebulosa Roseta (NGC 2237). Incluye simulaciones físicas en tiempo real —óptica de telescopios, guiado ecuatorial, apilado, calibración de darks y flats, matriz de Bayer y procesado final— y un recorrido narrado bilingüe (ES/EN)."
+  summary_en: "Interactive 9-stage visual observatory built around an original photograph of the Rosette Nebula (NGC 2237). Features real-time physics simulations—telescope optics, equatorial autoguiding, stacking, dark/flat calibration, Bayer RGB reconstruction, and post-processing—plus a bilingual narrated tour (EN/ES)."
+  purpose: "Divulgar cómo se captura realmente el cielo profundo sin dependencias externas ni backend, ejecutando la simulación del sensor CMOS en el navegador con un Web Worker."
+  purpose_en: "Built to demystify how deep-sky photographs are captured, running a zero-dependency client-side CMOS detector simulation in a Web Worker."
+  technologies:
+    - TypeScript
+    - Canvas 2D
+    - Web Workers
+    - Vite
+    - SVG
+  url: https://pabloreyes.es/astrophoto-anatomy/
+
 - id: xrai-vision
   title: X-RAI Vision
   year: 2026
@@ -19,7 +40,7 @@
   url: https://xrai.pabloreyes.es
 
 - id: openinsider
-  featured_order: 1
+  featured_order: 2
   featured_summary: Reúne datos de supervisores europeos para seguir las compras y ventas de acciones que declaran los directivos de empresas cotizadas.
   title: OpenInsider
   year: 2022
@@ -77,7 +98,7 @@
     - Flask
 
 - id: backio
-  featured_order: 2
+  featured_order: 3
   title: Backio
   year: 2020
   image: backio_1.png
