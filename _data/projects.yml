@@ -1,3 +1,23 @@
+- id: congreso-de-los-gusanos
+  featured_order: 3
+  featured_summary: Un duelo por turnos inspirado en Worms. Elige a tu político, calcula el viento y abre un cráter en el Congreso con un Decreto Ley.
+  title: Congreso de los Gusanos
+  year: 2026
+  image: congreso-de-los-gusanos.webp
+  image_width: 1440
+  image_height: 900
+  summary: "Juego de artillería por turnos que lleva el humor de Worms a la política española. Cuatro personajes se baten en el Congreso, en un plató de televisión o a bordo del Falcon. Cada uno tiene tres armas propias, del Decreto Ley a la Cabra de la Legión."
+  summary_en: "A turn-based artillery game that brings the humour of Worms to Spanish politics. Four characters face off in Congress, in a TV studio or aboard the government jet. Each has three signature weapons, from a decree to the Spanish Legion’s goat."
+  purpose: "Puedes jugar contra la máquina o invitar a otra persona con un enlace. El viento desvía algunos disparos y las explosiones cambian el terreno para el siguiente turno."
+  purpose_en: "Play against the computer or invite a friend to a duel with a link. Wind can push shots off course, and explosions reshape the terrain for the next turn."
+  technologies:
+    - TypeScript
+    - Canvas 2D
+    - WebRTC
+    - Trystero
+    - Vite
+  url: https://congresodelosgusanos.es/
+
 - id: astrophoto-anatomy
   featured_order: 1
   featured_summary: Observatorio web interactivo en 9 etapas que explica cómo se construye una astrofotografía desde los fotones y la óptica hasta el apilado, la calibración y el procesado final.
@@ -98,7 +118,6 @@
     - Flask
 
 - id: backio
-  featured_order: 3
   title: Backio
   year: 2020
   image: backio_1.png
