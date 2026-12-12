@@ -4,6 +4,7 @@ title: De mayor quiero ser niño
 date: '2007-12-10'
 published: true
 comments: false
+image: /images/uploads/posts/de-mayor-quiero-ser-nino/de-mayor-quiero-ser-nino.png
 excerpt: Desde la ventanilla del tren a Granada, unos niños que juegan al fútbol me hacen pensar en lo que significa crecer.
 archive_source: https://web.archive.org/web/20071217234011/http://tronfi.net/blog/2007/12/10/de-mayor-quiero-ser-nino/
 archive_original_urls:

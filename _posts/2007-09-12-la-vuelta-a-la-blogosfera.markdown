@@ -4,6 +4,7 @@ title: La vuelta a la blogosfera
 date: '2007-09-12'
 published: true
 comments: false
+image: /images/uploads/posts/la-vuelta-a-la-blogosfera/la-vuelta-a-la-blogosfera.png
 excerpt: Cómo perdí tronfi.com y acabé empezando de cero en tronfi.net.
 archive_source: https://web.archive.org/web/20080117075948/http://tronfi.net/blog/2007/09/12/la-vuelta-a-la-blogosfera/
 archive_original_urls:

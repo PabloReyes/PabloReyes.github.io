@@ -4,6 +4,7 @@ title: Adquisición de Creative Zen Micro
 date: '2005-07-23'
 published: true
 comments: false
+image: /images/uploads/posts/adquisicion-de-creative-zen-micro/adquisicion-de-creative-zen-micro.png
 excerpt: Mis primeras impresiones del Creative Zen Micro y cómo conseguí pasarle música desde Ubuntu.
 archive_source: https://web.archive.org/web/20060522004416/http://tronfi.com:80/2005/07/23/adquisicion-de-creative-zen-micro/
 archive_original_urls:
