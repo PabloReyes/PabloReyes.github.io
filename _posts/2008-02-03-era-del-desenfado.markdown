@@ -6,6 +6,10 @@ date: 2008-02-03
 category: Personal
 image: /images/uploads/posts/era-del-desenfado/colorful-suit.png
 excerpt: "Empresas y políticos adoptan un estilo más relajado y cercano para parecer más modernos y accesibles."
+archive_source: https://web.archive.org/web/20100621045357/http://pabloreyes.es/opinion/la-era-del-desenfado/
+archive_original_urls:
+- http://pabloreyes.es/opinion/la-era-del-desenfado/
+archive_original_date: '2008-02-03'
 ---
 
 Todos hemos visto como, desde hace unos años acá, uno de los principales objetivos de las empresas ha sido el hacerse

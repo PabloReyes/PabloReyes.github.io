@@ -4,6 +4,8 @@
     <p class="article-archive-note__title">
       {% if page.archive_copy_date %}
         {% if page.lang == 'en' %}Restored from a copy kept by the author{% else %}Texto recuperado de una copia del autor{% endif %}
+      {% elsif page.archive_source_type == 'repository' %}
+        {% if page.lang == 'en' %}Restored from the blog archive{% else %}Entrada recuperada del archivo del blog{% endif %}
       {% elsif page.lang == 'en' %}
         Restored from archive.org
       {% else %}
@@ -27,6 +29,8 @@
   <a href="{{ archive_url | escape }}">
     {% if page.archive_index_url %}
       {% if page.lang == 'en' %}View the indexed URL{% else %}Ver la URL histórica indexada{% endif %}
+    {% elsif page.archive_source_type == 'repository' %}
+      {% if page.lang == 'en' %}View the copy on GitHub{% else %}Ver la copia en GitHub{% endif %}
     {% elsif page.lang == 'en' %}
       View the original snapshot
     {% else %}

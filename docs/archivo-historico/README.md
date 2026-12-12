@@ -10,8 +10,8 @@ al total original de los tres blogs: solo documenta el material localizado.
 - 12 imágenes recuperadas y copiadas al repositorio, incluidas las tres gráficas de Windows XP vs. Windows Vista.
 - 9 referencias a imágenes sin copia disponible en el sitio, con una imagen
   de sustitución y un enlace a la referencia archivada.
-- 9 grupos ya presentes en el sitio o en sus borradores.
-- 114 URLs de entradas pendientes cuya reproducción falló, y 7 enlaces adicionales observados sin cuerpo recuperado.
+- 13 entradas de la importación de julio de 2024 con capturas individuales verificadas, tres capturas adicionales y una versión anterior en inglés.
+- 106 URLs de entradas pendientes cuya reproducción falló, y 7 enlaces adicionales observados sin cuerpo recuperado.
 - 6 entradas retiradas del blog y otras 6 descartadas antes de su publicación en la PR 25.
 - Las otras filas marcan enlaces sin copia, piezas principalmente
   multimedia, atribuciones ajenas o no verificadas y casos de revisión editorial. No se republican letras, poemas ni traducciones completas de terceros sin licencia comprobada.
@@ -27,6 +27,18 @@ mantiene la copia histórica. Algunas capturas de tronfi.com
 posteriores al cierre devuelven páginas de aparcamiento; no se importan.
 El índice devolvió URLs adicionales cuya reproducción falló por conexión. No se
 consideran perdidas definitivamente ni se reconstruyó su texto a partir de fragmentos.
+
+## Entradas que ya estaban en el blog
+
+Las 15 entradas incorporadas en julio de 2024 llevan el mismo aviso de procedencia.
+En 13 casos el enlace abre la captura individual en Wayback. Para «A mi familia» y
+«Experiencia Nueva York» abre la primera copia en GitHub, ya que no se ha localizado
+una captura de esos textos en Wayback. Las fechas de Jekyll se mantienen aunque
+la captura muestre otra fecha. «Felizmente feliz» sigue sin publicarse.
+
+La captura de «A curious guy getting hands dirty» contiene una versión anterior
+en inglés. El texto en español de «Ensuciándome las manos en 2004» se incorporó
+por separado en 2020.
 
 ## Historial del propio repositorio
 

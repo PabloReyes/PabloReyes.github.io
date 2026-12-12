@@ -6,6 +6,10 @@ date: 2011-02-27
 category: Personal
 image: /images/uploads/posts/ilusiones-que-aun-no-llegan/paper-boat.png
 excerpt: Futuro, ilusiones y planes desde Stuttgart.
+archive_source: https://web.archive.org/web/20110724064556/http://pabloreyes.es/personal/ilusiones-que-no-llegan/
+archive_original_urls:
+- http://pabloreyes.es/personal/ilusiones-que-no-llegan/
+archive_original_date: '2011-02-27'
 ---
 
 Una habitación de doce metros cuadrados dan pocas posibilidades de diversión más allá de los momentos puntuales de reunión con los amigos (comida/cena), que con esto de los exámenes, cada vez son y duran menos. Da mucho tiempo para pensar, eso sí.

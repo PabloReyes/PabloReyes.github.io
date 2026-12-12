@@ -8,6 +8,10 @@ image: /images/uploads/posts/metodo-diana-pi/pi-diana-scatter.png
 excerpt: "Una aproximación al número pi a través del método de la diana."
 external_js:
   - https://cdn.mathjax.org/mathjax/latest/MathJax.js?config=TeX-MML-AM_CHTML
+archive_source: https://web.archive.org/web/20100621044520/http://pabloreyes.es/general/aproximandonos-a-pi/
+archive_original_urls:
+- http://pabloreyes.es/general/aproximandonos-a-pi/
+archive_original_date: '2008-10-29'
 ---
 
 

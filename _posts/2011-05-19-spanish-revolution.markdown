@@ -6,6 +6,10 @@ date: 2011-05-19
 category: Personal
 image: /images/uploads/posts/spanish-revolution/megaphone-hands.png
 excerpt: "Una reflexión sobre el movimiento 15M y la situación política en España."
+archive_source: https://web.archive.org/web/20110724064238/http://pabloreyes.es/opinion/spanishrevolution/
+archive_original_urls:
+- http://pabloreyes.es/opinion/spanishrevolution/
+archive_original_date: '2011-05-19'
 ---
 
 Muchas cosas me separan de la tierra que más quiero: mi familia, mis amigos, mi novia, mi gente… Pero cuando leo la
