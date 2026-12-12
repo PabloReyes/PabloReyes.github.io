@@ -7,12 +7,13 @@ al total original de los tres blogs: solo documenta el material localizado.
 ## Resultado
 
 - 37 entradas recuperadas como posts de Jekyll, 36 a partir de capturas de Wayback y una a partir de una copia del autor.
-- 13 imágenes recuperadas y copiadas al repositorio, incluidas las tres gráficas de Windows XP vs. Windows Vista.
+- 12 imágenes recuperadas y copiadas al repositorio, incluidas las tres gráficas de Windows XP vs. Windows Vista.
 - 9 referencias a imágenes sin copia disponible en el sitio, con una imagen
   de sustitución y un enlace a la referencia archivada.
 - 9 grupos ya presentes en el sitio o en sus borradores.
-- 120 URLs de entradas pendientes cuya reproducción falló, y 9 enlaces adicionales observados sin cuerpo recuperado.
-- Las otras filas marcan entradas retiradas, extractos, enlaces sin copia, piezas principalmente
+- 114 URLs de entradas pendientes cuya reproducción falló, y 7 enlaces adicionales observados sin cuerpo recuperado.
+- 6 entradas retiradas del blog y otras 6 descartadas antes de su publicación en la PR 25.
+- Las otras filas marcan enlaces sin copia, piezas principalmente
   multimedia, atribuciones ajenas o no verificadas y casos de revisión editorial. No se republican letras, poemas ni traducciones completas de terceros sin licencia comprobada.
 
 Se conservan los títulos, texto y fechas observados, siguiendo la fecha más
