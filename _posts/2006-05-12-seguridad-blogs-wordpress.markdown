@@ -6,6 +6,10 @@ date: 2006-05-12
 category: Personal
 image: /images/uploads/posts/seguridad-blogs-wordpress/john-the-ripper.png
 excerpt: "Una exploración sobre la seguridad en blogs y cómo conseguí acceso a varios paneles de administración."
+archive_source: https://web.archive.org/web/20060521015957/http://tronfi.com:80/2006/05/12/seguridad-en-blogs-o-como-consegui-entrar-en-paneles-de-administracion/
+archive_original_urls:
+- http://tronfi.com/2006/05/12/seguridad-en-blogs-o-como-consegui-entrar-en-paneles-de-administracion/
+archive_original_date: '2006-05-12'
 ---
 
 La gente no se da cuenta de que la seguridad es un punto importante a la hora de navegar en Internet.

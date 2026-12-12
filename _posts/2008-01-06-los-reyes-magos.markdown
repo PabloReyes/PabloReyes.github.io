@@ -6,6 +6,10 @@ date: 2006-01-05
 category: Personal
 image: /images/uploads/posts/los-reyes-magos/gift-boxes.png
 excerpt: "Reflexión sobre la transformación de la historia de los Reyes Magos y su impacto en la sociedad moderna."
+archive_source: https://web.archive.org/web/20100621045457/http://pabloreyes.es/opinion/los-reyes-magos/
+archive_original_urls:
+- http://pabloreyes.es/opinion/los-reyes-magos/
+archive_original_date: '2008-01-23'
 ---
 
 Quién sabe si existieron o no los Reyes Magos, esos Reyes que, guiados por una estrella fueron a rendir tributo y

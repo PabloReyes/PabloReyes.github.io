@@ -6,6 +6,10 @@ date: 2010-05-20
 category: Personal
 image: /images/uploads/posts/cada-dia-mas-tontos/kid-bubble.png
 excerpt: "El sobreproteccionismo y el excesivo mimo a los niños nos está convirtiendo en una sociedad cada vez más débil y dependiente."
+archive_source: https://web.archive.org/web/20100621044329/http://pabloreyes.es/opinion/cada-dia-mas-tontos/
+archive_original_urls:
+- http://pabloreyes.es/opinion/cada-dia-mas-tontos/
+archive_original_date: '2010-05-28'
 ---
 Cada días estamos más delicados. Más agilipollados diría yo.
 

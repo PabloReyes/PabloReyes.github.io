@@ -6,6 +6,10 @@ date: 2010-09-19
 category: Personal
 image: /images/uploads/posts/felizmente-feliz/no-image.jpg
 excerpt: "Un mes en Stuttgart, y ya me siento como en casa."
+archive_source: https://web.archive.org/web/20110724064412/http://pabloreyes.es/personal/felizmente-feliz/
+archive_original_urls:
+- http://pabloreyes.es/personal/felizmente-feliz/
+archive_original_date: '2010-10-03'
 ---
 
 Me queda un año aquí, y ya veo con tristeza el día que toque la despedida. En un sólo mes he aprendido muchísimas cosas, he conocido a mucha gente que creo que dejarán marca y me he divertido como pocas veces.

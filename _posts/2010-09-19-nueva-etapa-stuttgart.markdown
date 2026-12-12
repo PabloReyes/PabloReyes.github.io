@@ -6,6 +6,10 @@ date: 2010-09-19
 category: Personal
 image: /images/uploads/posts/nueva-etapa-stuttgart/suitcase-compass.png
 excerpt: El comienzo de una nueva etapa en Stuttgart, Alemania, como estudiante ERASMUS.
+archive_source: https://web.archive.org/web/20101001162241/http://pabloreyes.es/personal/la-nueva-etapa-stuttgart/
+archive_original_urls:
+- http://pabloreyes.es/personal/la-nueva-etapa-stuttgart/
+archive_original_date: '2010-09-19'
 ---
 
 Más de dos semanas hace ya desde que aterricé en Stuttgart para vivir una experiencia que llevo años esperando. Por fin,

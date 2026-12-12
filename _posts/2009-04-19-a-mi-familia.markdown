@@ -6,6 +6,8 @@ date: 2009-04-19
 category: Personal
 image: /images/uploads/posts/a-mi-familia/envelope-heart.png
 excerpt: "Una carta a mi familia, a la que debo todo lo que soy."
+archive_source: https://github.com/PabloReyes/PabloReyes.github.io/blob/0fa610adadaac2b529743d559ccf62e9c3b72ea7/_posts/2009-04-19-a-mi-familia.markdown
+archive_source_type: repository
 ---
 
 A mis hermanas, Rocío y Almudena, les debo prácticamente toda mi infancia. Protectoras como una segunda madre y

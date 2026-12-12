@@ -6,6 +6,10 @@ date: 2005-12-05
 category: Personal
 image: /images/uploads/posts/copia-este-libro/book-copies.png
 excerpt: "Impresiones sobre el libro de David Bravo, 'Copia este libro'."
+archive_source: https://web.archive.org/web/20060507082427/http://tronfi.com:80/2005/12/02/me-llega-copia-este-libro/
+archive_original_urls:
+- http://tronfi.com/2005/12/02/me-llega-copia-este-libro/
+archive_original_date: '2005-12-02'
 ---
 
 Como comenté hace algún tiempo, compré el libro de David Bravo. Bien, pues hoy me ha llegado después de 2 meses. Alguno

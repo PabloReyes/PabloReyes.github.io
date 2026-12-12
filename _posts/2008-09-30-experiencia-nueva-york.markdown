@@ -6,6 +6,8 @@ date: 2008-09-30
 category: Personal
 image: /images/uploads/posts/experiencia-nueva-york/times-square-friends.png
 excerpt: "Un repaso a mi primer viaje a Nueva York con amigos"
+archive_source: https://github.com/PabloReyes/PabloReyes.github.io/blob/babfd37ace5f1fcaf09e1f81f83ab95dc6c6b71c/_posts/2008-09-30-experiencia-nueva-york.markdown
+archive_source_type: repository
 ---
 
 ## 15 de Septiembre

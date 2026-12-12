@@ -119,6 +119,31 @@ class SiteContractTest < Minitest::Test
     assert_includes layout, "{{ site.author.name }}"
   end
 
+  def test_restored_articles_link_to_their_sources_before_the_text
+    skip "Run a production build before generated-site checks" unless SITE.join("index.html").file?
+
+    ROOT.glob("_posts/*").each do |path|
+      fields = front_matter(path)
+      next if fields["published"] == false
+
+      slug = path.basename(".*").to_s.sub(/\A\d{4}-\d{2}-\d{2}-/, "")
+      html = SITE.join(slug, "index.html").read
+      notes = html.scan(%r{<aside class="article-archive-note".*?</aside>}m)
+      if fields["archive_source"]
+        assert_equal 1, notes.size, slug
+        assert_operator html.index(notes.first), :<, html.index('<div class="post-content">'), slug
+        url = fields.fetch("archive_index_url", fields["archive_source"])
+        assert_includes notes.first, %(href="#{url}"), slug
+        if fields["archive_source_type"] == "repository"
+          assert_includes notes.first, "GitHub", slug
+          refute_includes notes.first, "archive.org", slug
+        end
+      else
+        assert_empty notes, slug
+      end
+    end
+  end
+
   def test_opencode_automation_remains_absent
     workflow_paths = ROOT.glob(".github/workflows/**/*").select(&:file?)
     matches = workflow_paths.select { |path| path.read.match?(/opencode|gemini_api_key/i) }

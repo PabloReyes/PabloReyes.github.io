@@ -6,6 +6,10 @@ date: 2010-05-19
 category: Personal
 image: /images/uploads/posts/carpe-diem/coffee-cup.png
 excerpt: Sobre la importancia de aprovechar el tiempo y vivir la vida como uno quiere.
+archive_source: https://web.archive.org/web/20100621044401/http://pabloreyes.es/opinion/carpe-diem-quam-minimum-credula-postero/
+archive_original_urls:
+- http://pabloreyes.es/opinion/carpe-diem-quam-minimum-credula-postero/
+archive_original_date: '2010-05-19'
 ---
 
 Es difícil negar la evidencia: Estamos aquí un tiempo limitado, y lo peor es que este límite es incierto. No existe,

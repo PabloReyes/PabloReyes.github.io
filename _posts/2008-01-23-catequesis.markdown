@@ -6,6 +6,10 @@ date: 2008-01-23
 category: Personal
 image: /images/uploads/posts/catequesis/single-path.png
 excerpt: "Reflexión sobre la enseñanza de la religión en las escuelas y la catequesis."
+archive_source: https://web.archive.org/web/20100621045441/http://pabloreyes.es/opinion/ni-dos-horas-ni-veinte-el-que-quiera-religion-que-haga-la-catequesis/
+archive_original_urls:
+- http://pabloreyes.es/opinion/ni-dos-horas-ni-veinte-el-que-quiera-religion-que-haga-la-catequesis/
+archive_original_date: '2008-01-23'
 ---
 
 Aún recuerdo cuando estaba en el colegio y tenía que dar la asignatura de Religión, en la que teníamos un libro lleno de
